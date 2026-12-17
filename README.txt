@@ -42,30 +42,6 @@ Program ini mencatat booking klien, mengecek bentrok jadwal secara otomatis, men
 
 ## 3. Alur Program
 
-```mermaid
-flowchart TD
-    A([Mulai]) --> B[bacaData: ambil data dari file]
-    B --> C[Tampilkan sapaan dan jumlah data]
-    C --> D[Tampilkan menu]
-    D --> E{Pilihan menu}
-    E -->|1| F[Daftar Layanan]
-    E -->|2| G[Booking Baru]
-    E -->|3| H[Cek Jadwal]
-    E -->|4| I[Daftar Booking]
-    E -->|5| J[Cari Booking]
-    E -->|6| K[Ubah Status]
-    E -->|7| L[Rekap Pendapatan]
-    E -->|0| M[simpanData]
-    F --> D
-    G --> D
-    H --> D
-    I --> D
-    J --> D
-    K --> D
-    L --> D
-    M --> N([Selesai])
-```
-
 ### Langkah-langkah
 1. Program dimulai dan `bacaData()` memuat data booking lama dari `data_booking.dat` (jika ada).
 2. Menu utama ditampilkan, pengguna memilih 0-7.
